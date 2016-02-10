@@ -4,7 +4,11 @@
   -sample date id river section len sex family
 
 ###Things to add
+
 -[ ] Scales for all points and lines  
+
+-[ ]  fgd
+ 
 Stream shapefile  
 Circles attr // length,family,recipient/donor section states (e.g. biomass)  
 Birth pool  
