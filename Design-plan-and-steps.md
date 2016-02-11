@@ -22,7 +22,8 @@ Color by enc? grey for enc=0
 .force?
   -collisions
 path
-  -separate lanes for moving up/staying/moving down
+  -separate lanes for moving up/staying/moving down? or order by size?
+  - intensity = distance moved
   -jiggle fish before they stay, or color-code fish before/after moving
 
 ##Antenna data
