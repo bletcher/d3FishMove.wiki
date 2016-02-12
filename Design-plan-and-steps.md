@@ -19,10 +19,14 @@ Summary on the bottom of #,% moving up/staying/moving down
 Select-a-fish
 Color by enc? grey for enc=0 
 
+As an option or second panel, center locations on current section - show up/down movement. add sideways histogram this naturally shows movement kernel. good way way to evaluate model of kernel. show overall kernel, and compare to current year.
+  - put this next to the 'state' graph of locations
+
 .force?
   -collisions
 path
   -separate lanes for moving up/staying/moving down? or order by size?
+  - or fish going upstream go on an arc to the left and 'get off' at the correct section - likewise for downstream fish on the right.
   - intensity = distance moved
   -jiggle fish before they stay, or color-code fish before/after moving
 
