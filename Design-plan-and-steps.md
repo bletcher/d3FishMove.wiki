@@ -5,7 +5,7 @@
 
 ###Things to add
 
--[ ] Scales for all points and lines  
+-[x ] Scales for all points and lines  
 
  
 Stream shapefile 
@@ -16,12 +16,13 @@ Death pool? color by sample last seen
 
 Histogram on the side for count
 Summary on the bottom of #,% moving up/staying/moving down
-Select-a-fish
+Select-a-fish, and add a trace for the selected fish
 Color by enc? grey for enc=0 
 
 As an option or second panel, center locations on current section - show up/down movement. add sideways histogram this naturally shows movement kernel. good way way to evaluate model of kernel. show overall kernel, and compare to current year.
   - put this next to the 'state' graph of locations
 
+###moving the dots
 .force?
   -collisions
 path
