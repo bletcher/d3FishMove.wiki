@@ -35,7 +35,7 @@ path
 **df columns**
   -sample date id species antenna river? section? sex family
 
-###Things to add
+# Big Picture Things to Add
 Consider a heat map of p(moving to each section) on the network, based on selecting any one section in the network. Based on model results, not raw data.
 
 Consider an alluvial map like [http://nickrabinowitz.com/projects/d3/alluvial/alluvial-dynamic.html] to show flows of fish over time. Could line up whole network and rank by section # or by count/biomass. Could select a section (or maybe a fish within a section) and trace future sections.
