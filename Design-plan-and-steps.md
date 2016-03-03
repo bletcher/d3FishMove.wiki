@@ -17,6 +17,7 @@ Death pool? color by sample last seen
 Histogram on the side for count
 Summary on the bottom of #,% moving up/staying/moving down
 Select-a-fish, and add a trace for the selected fish
+Select-a-group of fish - single section by clicking on bar (fish move from), single section by cntl-clicking on bar (fish move to), single section by double clicking on bar (fish ever move to or from)
 Color by enc? grey for enc=0 
 
 As an option or second panel, center locations on current section - show up/down movement. add sideways histogram this naturally shows movement kernel. good way way to evaluate model of kernel. show overall kernel, and compare to current year.
@@ -38,4 +39,4 @@ path
 # Big Picture Things to Add
 Consider a heat map of p(moving to each section) on the network, based on selecting any one section in the network. Based on model results, not raw data.
 
-Consider an alluvial map like [http://nickrabinowitz.com/projects/d3/alluvial/alluvial-dynamic.html] to show flows of fish over time. Could line up whole network and rank by section # or by count/biomass. Could select a section (or maybe a fish within a section) and trace future sections.
+Consider an alluvial map like [http://nickrabinowitz.com/projects/d3/alluvial/alluvial-dynamic.html] to show flows of fish over time from section to section. Could line up whole network and rank by section # or by count/biomass. Could select a section (or maybe a fish within a section) and trace future sections.
