@@ -1,7 +1,7 @@
 
 ##Sample data
 **df columns**
-  -sample date id species river section len sex family
+  -sample date id species river section len sex family year season
 
 ###Things to add
 
