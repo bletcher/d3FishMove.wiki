@@ -11,10 +11,14 @@ Circles attr // species,length,family,recipient/donor section states (e.g. bioma
 Birth pool  
 Death pool? color by sample last seen
 
-Summary on the bottom of #,% moving up/staying/moving down
-Select-a-fish, and add a trace for the selected fish
-Select-a-group of fish - single section by clicking on bar (fish move from), single section by cntl-clicking on bar (fish move to), single section by double clicking on bar (fish ever move to or from)
-Color by enc? grey for enc=0 
+Summary on the bottom of #, % moving up/staying/moving down
+[done] Select-a-fish, and add a trace for the selected fish
+[done, first one only] Select-a-group of fish - single section by clicking on bar (fish move from), single section by cntl-clicking on bar (fish move to), single section by double clicking on bar (fish ever move to or from)
+[done] Color by enc? grey for enc=0 
+
+Hierarchical up-aggregating - for #/section and movement kernel and other potential metrics allow picking level of aggregation: all, spp*season+river (all combos). Ability to pick different levels and to get details on demand from the desired level.
+
+Add tributaries - need to figure out best way. Three panels to left of primary graph?
 
 ###moving the dots
 .force?
