@@ -7,7 +7,7 @@ Get the most recent version of getWBData using:
 Data are accessed for WB and SB in separate but parallel paths, then the data are combined for transfer to the web app.
 Below 'XX' will stand for 'WB' or 'SB'
 
-These steps occur on Osensei in the getWBCoreDataForD3FishMove subdirectory
+These steps occur on **osensei** in the `getWBCoreDataForD3FishMove` subdirectory
 ###Data flow steps:
 1. 1_getXXCoreData.R
 2. 2_prepareXXRawData.R
@@ -15,3 +15,9 @@ These steps occur on Osensei in the getWBCoreDataForD3FishMove subdirectory
 4. 4_combineWatersheds.R
 
 Output from these 4 steps is `dataWBSBForD3.RData` which contains the tables `cd` (coreData) and `envData`.
+
+Move `dataWBSBForD3.RData` from osensei to felek in `/home/ben/d3FishMove/forceV4/selectWatershed/dev/`.
+
+These steps occur on **felek** in `/home/ben/d3FishMove/forceV4/selectWatershed/dev/`.
+###Data flow steps:
+1. run `createCSVFromDataWBSBForD3.R`
