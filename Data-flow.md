@@ -20,4 +20,4 @@ Move `dataWBSBForD3.RData` from osensei to felek in `/home/ben/d3FishMove/forceV
 
 These steps occur on **felek** in `/home/ben/d3FishMove/forceV4/selectWatershed/dev/`.
 ###Data flow steps:
-1. run `createCSVFromDataWBSBForD3.R`
+1. Run `createCSVFromDataWBSBForD3.R`. This creates coreDataOut.csv and envDataOut.csv. These get read into the app.
